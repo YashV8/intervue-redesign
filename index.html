@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Intervue — The Operating System for Elite Technical Hiring</title>
+<meta name="description" content="Expert-led technical interviews on demand. Save 83% of engineering bandwidth. The infrastructure modern engineering teams run on."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" id="nav-logo-link">
+      <span class="logo-mark">▸</span>
+      <span class="logo-text">intervue</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#why">Why Intervue</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#solutions">Solutions</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#resources">Resources</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#" class="btn-ghost" id="nav-login">Login</a>
+      <a href="#" class="btn-primary" id="nav-demo">Request Demo</a>
+    </div>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="#why" class="mobile-link">Why Intervue</a></li>
+    <li><a href="#products" class="mobile-link">Products</a></li>
+    <li><a href="#solutions" class="mobile-link">Solutions</a></li>
+    <li><a href="#impact" class="mobile-link">Impact</a></li>
+    <li><a href="#resources" class="mobile-link">Resources</a></li>
+    <li><a href="#" class="mobile-link">Login</a></li>
+    <li><a href="#" class="btn-primary mobile-cta">Request Demo</a></li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════
+     HERO — Cluely-style cinematic full-bleed
+═══════════════════════════════════════ -->
+<section id="hero">
+  <!-- Cinematic layered background -->
+  <div class="hero-bg">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-bg-glow glow-left"></div>
+    <div class="hero-bg-glow glow-right"></div>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-noise"></div>
+    <!-- Horizon line -->
+    <div class="hero-horizon"></div>
+  </div>
+
+  <!-- Centered copy -->
+  <div class="hero-content">
+    <div class="hero-badge" id="hero-badge">
+      <span class="badge-dot"></span>
+      <span>AI-Native · Expert-Led · Global Scale</span>
+    </div>
+    <h1 class="hero-headline" id="hero-headline">
+      We handle the interviews.<br/>
+      <span class="hero-hl-dim">Your engineers build.</span>
+    </h1>
+    <p class="hero-sub" id="hero-sub">
+      Expert-led technical interviews on demand.<br/>
+      Save 83% of your team's bandwidth without sacrificing signal.
+    </p>
+    <div class="hero-actions" id="hero-actions">
+      <a href="#" class="btn-primary btn-hero" id="hero-cta-main">Request Demo</a>
+      <a href="#" class="btn-ghost btn-hero" id="hero-cta-sec">For Candidates ↗</a>
+    </div>
+    <div class="hero-proof" id="hero-proof">
+      <span class="proof-item"><strong>2.5×</strong> faster hiring</span>
+      <span class="proof-sep">·</span>
+      <span class="proof-item"><strong>83%</strong> bandwidth saved</span>
+      <span class="proof-sep">·</span>
+      <span class="proof-item"><strong>4.3/5</strong> candidate rating</span>
+    </div>
+  </div>
+
+  <!-- Product mockup rising from bottom (Cluely-style) -->
+  <div class="hero-mockup-wrap" id="hero-mockup">
+    <div class="hero-mockup">
+      <!-- Mock browser chrome -->
+      <div class="mock-chrome">
+        <div class="mock-dots">
+          <span class="m-dot red"></span>
+          <span class="m-dot yellow"></span>
+          <span class="m-dot green"></span>
+        </div>
+        <div class="mock-url">
+          <span class="mock-lock">🔒</span>
+          <span>app.intervue.io · Live Session</span>
+        </div>
+        <div class="mock-actions">
+          <span class="live-pill"><span class="live-dot"></span>LIVE</span>
+        </div>
+      </div>
+      <!-- Mock interview UI body -->
+      <div class="mock-body">
+        <!-- Left: video feeds -->
+        <div class="mock-videos">
+          <div class="mock-vid-primary">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=420&h=280&fit=crop&crop=face" alt="Interviewer on video call" loading="lazy"/>
+            <div class="vid-label interviewer-label">Ex-Google L6 · Interviewer</div>
+            <div class="vid-mic-on"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg></div>
+          </div>
+          <div class="mock-vid-secondary">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&h=140&fit=crop&crop=face" alt="Candidate on video call" loading="lazy"/>
+            <div class="vid-label">Candidate</div>
+          </div>
+          <!-- AI overlay pill -->
+          <div class="ai-insight-pill">
+            <span class="ai-pill-icon">✦</span>
+            <span>AI scoring in progress…</span>
+          </div>
+        </div>
+        <!-- Right: code + report panel -->
+        <div class="mock-panel">
+          <div class="mock-panel-tabs">
+            <span class="ptab active">Code</span>
+            <span class="ptab">System Design</span>
+            <span class="ptab">Report</span>
+          </div>
+          <div class="mock-code">
+            <div class="code-line"><span class="c-kw">def</span> <span class="c-fn">longest_palindrome</span>(s):</div>
+            <div class="code-line pad1"><span class="c-kw">if</span> <span class="c-kw">not</span> s: <span class="c-kw">return</span> <span class="c-str">""</span></div>
+            <div class="code-line pad1">start, end = <span class="c-num">0</span>, <span class="c-num">0</span></div>
+            <div class="code-line pad1"><span class="c-kw">for</span> i <span class="c-kw">in</span> <span class="c-fn">range</span>(<span class="c-fn">len</span>(s)):</div>
+            <div class="code-line pad2">l1 = <span class="c-fn">expand</span>(s, i, i)</div>
+            <div class="code-line pad2">l2 = <span class="c-fn">expand</span>(s, i, i+<span class="c-num">1</span>)</div>
+            <div class="code-line pad2">l = <span class="c-fn">max</span>(l1, l2)</div>
+            <div class="code-line pad2"><span class="c-kw">if</span> l &gt; end - start:</div>
+            <div class="code-line pad3">start = i - (l-<span class="c-num">1</span>) // <span class="c-num">2</span></div>
+            <div class="code-line pad3">end = i + l // <span class="c-num">2</span></div>
+            <div class="code-line pad1"><span class="c-kw">return</span> s[start:end+<span class="c-num">1</span>]</div>
+          </div>
+          <div class="mock-score-row">
+            <div class="score-chip">
+              <span class="score-label">Problem Solving</span>
+              <span class="score-bar"><span class="score-fill" style="width:88%"></span></span>
+              <span class="score-val">88</span>
+            </div>
+            <div class="score-chip">
+              <span class="score-label">Communication</span>
+              <span class="score-bar"><span class="score-fill" style="width:92%"></span></span>
+              <span class="score-val">92</span>
+            </div>
+            <div class="score-chip">
+              <span class="score-label">Code Quality</span>
+              <span class="score-bar"><span class="score-fill" style="width:79%"></span></span>
+              <span class="score-val">79</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS -->
+<section id="logos" class="logos-section">
+  <p class="logos-label">Trusted by engineering teams at</p>
+  <div class="marquee-track">
+    <div class="marquee-inner">
+      <span class="logo-name">XpressBees</span><span class="logo-sep">·</span>
+      <span class="logo-name">Gainwell</span><span class="logo-sep">·</span>
+      <span class="logo-name">Tekion</span><span class="logo-sep">·</span>
+      <span class="logo-name">Yubi</span><span class="logo-sep">·</span>
+      <span class="logo-name">Swiggy</span><span class="logo-sep">·</span>
+      <span class="logo-name">Razorpay</span><span class="logo-sep">·</span>
+      <span class="logo-name">Meesho</span><span class="logo-sep">·</span>
+      <span class="logo-name">XpressBees</span><span class="logo-sep">·</span>
+      <span class="logo-name">Gainwell</span><span class="logo-sep">·</span>
+      <span class="logo-name">Tekion</span><span class="logo-sep">·</span>
+      <span class="logo-name">Yubi</span><span class="logo-sep">·</span>
+      <span class="logo-name">Swiggy</span><span class="logo-sep">·</span>
+      <span class="logo-name">Razorpay</span><span class="logo-sep">·</span>
+      <span class="logo-name">Meesho</span><span class="logo-sep">·</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Products</span>
+      <h2 class="section-title">Comprehensive support<br/>for your entire hiring funnel</h2>
+      <p class="section-sub">Intervue combines human expertise with AI to add value at every stage — from first screen to final decision.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card reveal" id="product-ai-screen">
+        <div class="product-card-header">
+          <div class="product-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
+          <span class="product-tag">AI-Powered</span>
+        </div>
+        <h3 class="product-name">AI Screen</h3>
+        <p class="product-desc">AI-based candidate screening with hygiene and technical checks. Filter signal from noise before a single human reviews.</p>
+        <a href="#" class="product-link">Explore AI Screen →</a>
+      </div>
+      <div class="product-card product-card-featured reveal" id="product-iaas">
+        <div class="product-card-header">
+          <div class="product-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <span class="product-tag">Core Product</span>
+        </div>
+        <h3 class="product-name">Interview as a Service</h3>
+        <p class="product-desc">Save 80% of your engineering time on initial rounds. Expert interviewers from top companies — on demand, at scale.</p>
+        <a href="#" class="product-link">Explore IaaS →</a>
+      </div>
+      <div class="product-card reveal" id="product-insights">
+        <div class="product-card-header">
+          <div class="product-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <span class="product-tag">Analytics</span>
+        </div>
+        <h3 class="product-name">Hiring Insights</h3>
+        <p class="product-desc">Real-time intelligence on your sourcing quality, pipeline velocity, and interviewer performance — so you always improve.</p>
+        <a href="#" class="product-link">Explore Insights →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY INTERVUE -->
+<section id="why" class="section section-dark">
+  <div class="container">
+    <div class="why-layout">
+      <div class="why-left reveal">
+        <span class="section-tag">Why Intervue</span>
+        <h2 class="section-title">We simplify hiring<br/>top-tier engineers.</h2>
+        <blockquote class="why-quote">
+          <p>"Intervue is a true game changer. As a hiring manager it makes my team very productive — I'm no longer worried about burning my team's interviewing bandwidth."</p>
+          <cite>— Engineering Lead, Series B Startup</cite>
+        </blockquote>
+      </div>
+      <div class="why-right">
+        <div class="why-pillar reveal" id="pillar-1"><div class="pillar-num">01</div><div class="pillar-body"><h4>Expert-led Interviews</h4><p>Access a marketplace of vetted professionals from top tech companies — Google, Meta, Amazon, and beyond.</p></div></div>
+        <div class="why-pillar reveal" id="pillar-2"><div class="pillar-num">02</div><div class="pillar-body"><h4>Candidate Experience</h4><p>Deliver structured, expert-led sessions that candidates recommend — 4.3/5 average rating across all rounds.</p></div></div>
+        <div class="why-pillar reveal" id="pillar-3"><div class="pillar-num">03</div><div class="pillar-body"><h4>Rapid Feedback Cycle</h4><p>Detailed, actionable reports within 120 minutes — enabling swift, high-confidence hiring decisions.</p></div></div>
+        <div class="why-pillar reveal" id="pillar-4"><div class="pillar-num">04</div><div class="pillar-body"><h4>Transparent Process</h4><p>Every report includes interviewer credentials. All sessions are on camera — fostering trust and fair evaluation.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Impact</span>
+      <h2 class="section-title">Global leader in<br/>technical interviewing</h2>
+    </div>
+    <div class="impact-stats reveal">
+      <div class="impact-stat" id="stat-1"><span class="impact-num" data-target="2.5" data-suffix="×">2.5×</span><span class="impact-label">faster hiring</span></div>
+      <div class="impact-stat" id="stat-2"><span class="impact-num" data-target="83" data-suffix="%">83%</span><span class="impact-label">engineering bandwidth saved</span></div>
+      <div class="impact-stat" id="stat-3"><span class="impact-num" data-target="4.3" data-suffix="/5">4.3/5</span><span class="impact-label">candidate recommendation score</span></div>
+    </div>
+    <div class="case-studies">
+      <div class="case-card reveal" id="case-1"><span class="case-tag">Case Study</span><h4 class="case-metric">3× reduction in time-to-hire</h4><p class="case-sub">6 weeks → 3 weeks</p><p class="case-company">XpressBees</p><a href="#" class="case-link">Read case study →</a></div>
+      <div class="case-card reveal" id="case-2"><span class="case-tag">Case Study</span><h4 class="case-metric">5% increase in applicant-to-hire ratio</h4><p class="case-sub">50% of applicants moving forward</p><p class="case-company">Yubi</p><a href="#" class="case-link">Read case study →</a></div>
+      <div class="case-card reveal" id="case-3"><span class="case-tag">Case Study</span><h4 class="case-metric">80% reduction in scheduling time</h4><p class="case-sub">30% increase in applicant engagement</p><p class="case-company">Tekion</p><a href="#" class="case-link">Read case study →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section section-dark">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title">Hear from the teams<br/>building with us</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="tcard reveal" id="tcard-1">
+        <p class="tcard-quote">"Intervue is a true game changer. As a hiring manager it makes my team very productive — I'm no longer worried about burning my team's interviewing bandwidth."</p>
+        <div class="tcard-author">
+          <img class="tcard-avatar" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&h=80&fit=crop&crop=face" alt="Aditya Kumar"/>
+          <div><span class="tcard-name">Aditya Kumar</span><span class="tcard-role">Engineering Manager · Series B</span></div>
+        </div>
+      </div>
+      <div class="tcard reveal" id="tcard-2">
+        <p class="tcard-quote">"The quality of interviewers is exceptional. We've scaled from 5 to 50 open roles without adding headcount to our recruiting team."</p>
+        <div class="tcard-author">
+          <img class="tcard-avatar" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=80&h=80&fit=crop&crop=face" alt="Shreya Patel"/>
+          <div><span class="tcard-name">Shreya Patel</span><span class="tcard-role">Head of Engineering · Fintech</span></div>
+        </div>
+      </div>
+      <div class="tcard reveal" id="tcard-3">
+        <p class="tcard-quote">"120-minute turnaround on feedback is a superpower. We move faster than competitors and never lose candidates to offer timelines."</p>
+        <div class="tcard-author">
+          <img class="tcard-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Rohan Desai"/>
+          <div><span class="tcard-name">Rohan Desai</span><span class="tcard-role">CTO · Growth-stage Startup</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTIONS -->
+<section id="solutions" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Solutions</span>
+      <h2 class="section-title">Tailored for every<br/>engineering org</h2>
+      <p class="section-sub">From high-growth startups to global enterprises — Intervue adapts to your hiring motion.</p>
+    </div>
+    <div class="solutions-list">
+      <div class="solution-row reveal" id="sol-1"><div class="sol-left"><span class="sol-num">01</span><div><h3 class="sol-title">Product Enterprises</h3><p class="sol-desc">Hire top engineers company-wide in minutes — at any scale, without slowing your teams down.</p></div></div><a href="#" class="sol-cta">Learn more →</a></div>
+      <div class="solution-row reveal" id="sol-2"><div class="sol-left"><span class="sol-num">02</span><div><h3 class="sol-title">IT Services</h3><p class="sol-desc">Conduct seamless technical interviews for large IT talent pipelines — consistent quality, every time.</p></div></div><a href="#" class="sol-cta">Learn more →</a></div>
+      <div class="solution-row reveal" id="sol-3"><div class="sol-left"><span class="sol-num">03</span><div><h3 class="sol-title">IT Staffing</h3><p class="sol-desc">Boost recruiter efficiency and productivity at scale — spend less time on coordination, more on people.</p></div></div><a href="#" class="sol-cta">Learn more →</a></div>
+      <div class="solution-row reveal" id="sol-4"><div class="sol-left"><span class="sol-num">04</span><div><h3 class="sol-title">Startups</h3><p class="sol-desc">Scale your tech teams fast with minimal effort — move at startup speed without sacrificing bar.</p></div></div><a href="#" class="sol-cta">Learn more →</a></div>
+      <div class="solution-row reveal" id="sol-5"><div class="sol-left"><span class="sol-num">05</span><div><h3 class="sol-title">Universities &amp; Colleges</h3><p class="sol-desc">Simplify campus hiring with scalable tech screening — designed for volume without noise.</p></div></div><a href="#" class="sol-cta">Learn more →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources" class="section section-dark">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Resources</span>
+      <h2 class="section-title">Get real-time updates<br/>from the field</h2>
+    </div>
+    <div class="resources-grid">
+      <div class="resource-card reveal" id="res-1"><span class="res-tag">Case Study</span><h4>How XpressBees achieved a 3× reduction in Time-to-Hire with Intervue</h4><a href="#" class="res-link">Read more →</a></div>
+      <div class="resource-card reveal" id="res-2"><span class="res-tag">Whitepaper</span><h4>Unlock the Secrets to Cutting Your Tech Hiring Time in Half</h4><a href="#" class="res-link">Read more →</a></div>
+      <div class="resource-card reveal" id="res-3"><span class="res-tag">Blog</span><h4>The Power of HR Metrics: How to measure &amp; improve HR performance</h4><a href="#" class="res-link">Read more →</a></div>
+      <div class="resource-card reveal" id="res-4"><span class="res-tag">Webinar</span><h4>How to evaluate HR tech in the age of AI?</h4><a href="#" class="res-link">Read more →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta-section" class="section cta-section">
+  <div class="cta-ambient"></div>
+  <div class="container cta-inner reveal">
+    <h2 class="cta-headline">Ready to transform<br/>how you hire?</h2>
+    <p class="cta-sub">Discover how interview-as-a-service can become your team's greatest competitive advantage.</p>
+    <div class="cta-actions">
+      <a href="#" class="btn-primary btn-lg" id="cta-demo-btn">Request Demo</a>
+      <a href="#" class="btn-ghost btn-lg" id="cta-contact-btn">Contact Sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" id="footer-logo"><span class="logo-mark">▸</span><span class="logo-text">intervue</span></a>
+        <p class="footer-tagline">The operating system for elite technical hiring.</p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col"><span class="footer-col-title">Products</span><a href="#">Outsource Tech Interviews</a><a href="#">AI Screen</a><a href="#">Hiring Insights</a><a href="#">Mock Interviews</a></div>
+        <div class="footer-col"><span class="footer-col-title">Solutions</span><a href="#">Product Enterprises</a><a href="#">IT Services</a><a href="#">IT Staffing</a><a href="#">Startups</a><a href="#">Universities</a></div>
+        <div class="footer-col"><span class="footer-col-title">Resources</span><a href="#">Blogs</a><a href="#">Case Studies</a><a href="#">Ebooks</a><a href="#">Whitepapers</a><a href="#">Webinars</a></div>
+        <div class="footer-col"><span class="footer-col-title">Company</span><a href="#">Why Intervue?</a><a href="#">Pricing</a><a href="#">Contact Us</a><a href="#">Privacy Policy</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Intervue. All rights reserved.</span>
+      <div class="footer-vs"><span>vs</span><a href="#">Karat</a><a href="#">Incruiter</a><a href="#">InterviewVector</a><a href="#">Barraiser</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
